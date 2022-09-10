@@ -2,7 +2,7 @@
 * Our approach is based on the idea of separating computation and coordination. While Singular is used as the computational backend, the coordination is done by GPI-Space.
 * GPI-Space uses the language of Petri nets to model algorithms in the coordination layer.
 <p align="center">
-  <img src="https://www.mathematik.uni-kl.de/~boehm/singulargpispace/Petrinetadd.jpg" />
+  <img src="https://www.mathematik.uni-kl.de/~boehm/singulargpispace/Petrinetadd.jpg" width="200" />
 </p>
 * The Singular/GPI-Space framework can be used on anything ranging from a personal computer and compute servers to ultrascale machines. In applications, it scales efficiently up to thousands of cores on HPC clusters.
 * Applications arise, so far, from algebraic geometry (certifying smoothness, resolution of singularities), tropical geometry (computing of tropicalizations with finite symmetries), geometric invariant theory (computing GIT-fans with finite symmetries), high energy physics (computing integration-by-parts identities for Feynman integrals), and condensed matter physics.
