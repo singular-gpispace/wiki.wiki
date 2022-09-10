@@ -1,9 +1,9 @@
 * [GPI-Space](https://www.itwm.fraunhofer.de/en/departments/hpc/products-and-services/gpi-space-memory-driven-computing.html) is a workflow management system, created and successfully applied to problems in high performance numerical simulation by the [Competence Center High Performance Computing](https://www.itwm.fraunhofer.de/de/abteilungen/hpc.html) of [Fraunhofer ITWM](https://www.itwm.fraunhofer.de/). We combine [Singular](https://www.singular.uni-kl.de/) with GPI-Space to create a way of performing massively parallel computations in computer algebra. 
 * Our approach is based on the idea of separating computation and coordination. While Singular is used as the computational backend, the coordination is done by GPI-Space.
 * GPI-Space uses the language of Petri nets to model algorithms in the coordination layer.
-<p align="center">
-  <img src="https://www.mathematik.uni-kl.de/~boehm/singulargpispace/Petrinetadd.jpg" width="200" />
-</p>
+  <p align="center">
+    <img src="https://www.mathematik.uni-kl.de/~boehm/singulargpispace/Petrinetadd.jpg" width="200" />
+  </p>
 * The Singular/GPI-Space framework can be used on anything ranging from a personal computer and compute servers to ultrascale machines. In applications, it scales efficiently up to thousands of cores on HPC clusters.
 * Applications arise, so far, from algebraic geometry (certifying smoothness, resolution of singularities), tropical geometry (computing of tropicalizations with finite symmetries), geometric invariant theory (computing GIT-fans with finite symmetries), high energy physics (computing integration-by-parts identities for Feynman integrals), and condensed matter physics.
 * While relying on GPI-Space allows us to apply state-of-the-art parallelization infrastructure in conjunction with Singular, our close collaboration has, in turn, also lead to introducing new programming constructs to GPI-Space, and to developing an open source version of GPI-Space.
