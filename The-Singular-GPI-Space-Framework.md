@@ -9,3 +9,5 @@
 * Future plans include connecting GPI-Space to the evolving system [OSCAR](https://oscar.computeralgebra.de/), which builds on and extends the four cornerstone systems [GAP](https://www.gap-system.org/), [Singular](https://www.singular.uni-kl.de/), [polymake](https://polymake.org/doku.php), and [Antic](https://github.com/wbhart/antic).
 
 Supported by [DFG](https://www.dfg.de/) [SFB-TRR 195](https://www.computeralgebra.de/sfb/) and [Forschungsinitiative Rheinland-Pfalz](https://mwwk.rlp.de/ar/themen/wissenschaft/forschungs-und-innovationspolitik/forschung-und-technologie/forschungsinitiative-des-landes-rlp/).
+
+![](https://www.mathematik.uni-kl.de/~boehm/singulargpispace/Petrinetadd.jpg)
