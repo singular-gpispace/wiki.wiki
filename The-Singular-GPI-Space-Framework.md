@@ -8,6 +8,7 @@
 * Since Aug 2022, installation of most of our code, including Singular and GPI-Space, is based on the super computing package manager [Spack](https://spack.readthedocs.io/en/latest/index.html), which allows for easy installation. See our [repository of new Spack packages](https://github.com/singular-gpispace/spack-packages). Packages usually move at some point to the [official repository of Spack packages](https://spack.readthedocs.io/en/latest/package_list.html). You do not have to take this into account, installation instructions always reference the appropriate location. 
 * Future plans include connecting GPI-Space to the evolving system [OSCAR](https://oscar.computeralgebra.de/), which builds on and extends the four cornerstone systems [GAP](https://www.gap-system.org/), [Singular](https://www.singular.uni-kl.de/), [polymake](https://polymake.org/doku.php), and [Antic](https://github.com/wbhart/antic).
 
+![](https://www.mathematik.uni-kl.de/~boehm/singulargpispace/Petrinetadd.jpg)
+
 Supported by [DFG](https://www.dfg.de/) [SFB-TRR 195](https://www.computeralgebra.de/sfb/) and [Forschungsinitiative Rheinland-Pfalz](https://mwwk.rlp.de/ar/themen/wissenschaft/forschungs-und-innovationspolitik/forschung-und-technologie/forschungsinitiative-des-landes-rlp/).
 
-![](https://www.mathematik.uni-kl.de/~boehm/singulargpispace/Petrinetadd.jpg)
