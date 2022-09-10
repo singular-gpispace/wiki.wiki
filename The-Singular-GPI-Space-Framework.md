@@ -14,5 +14,5 @@
 
 Supported by [DFG](https://www.dfg.de/) [SFB-TRR 195](https://www.computeralgebra.de/sfb/) and [Forschungsinitiative Rheinland-Pfalz](https://mwwk.rlp.de/ar/themen/wissenschaft/forschungs-und-innovationspolitik/forschung-und-technologie/forschungsinitiative-des-landes-rlp/).
 
-[![IMAGE ALT TEXT](https://www.mathematik.uni-kl.de/~boehm/singulargpispace/Petrinetadd.jpg)](https://www.mathematik.uni-kl.de/~boehm/singulargpispace/SingularGPISpace.mp4)
+[![IMAGE ALT TEXT](https://www.mathematik.uni-kl.de/~boehm/singulargpispace/video.png)](https://www.mathematik.uni-kl.de/~boehm/singulargpispace/SingularGPISpace.mp4)
 
