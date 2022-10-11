@@ -47,7 +47,7 @@ Integration-by-parts reductions of Feynman integrals using Singular and GPI-Spac
 [arxiv.org/abs/1908.04301](https://arxiv.org/abs/1908.04301)
 * Minisymposium SIAM AG 19, Bern:
 Massively parallel computations in algebraic geometry:
-** [Franz-Josef Pfreundt, Mirko Rahn, Alexandra Carpen-Amarie: ](https://mathsites.unibe.ch/siamag19/finalprogramme/www.conftool.com/siamag2019/index5761.html?page=browseSessions&print=export&ismobile=false&form_session=119)
+  ** [Franz-Josef Pfreundt, Mirko Rahn, Alexandra Carpen-Amarie: ](https://mathsites.unibe.ch/siamag19/finalprogramme/www.conftool.com/siamag2019/index5761.html?page=browseSessions&print=export&ismobile=false&form_session=119)
 [GPI-Space - Fraunhofer’s integrated solution to solve big problems on ultra scale machines ](https://mathsites.unibe.ch/siamag19/finalprogramme/www.conftool.com/siamag2019/index5761.html?page=browseSessions&print=export&ismobile=false&form_session=119)
 ** [Lukas Ristau: ](https://mathsites.unibe.ch/siamag19/finalprogramme/www.conftool.com/siamag2019/index5761.html?page=browseSessions&print=export&ismobile=false&form_session=119)[Using Petri nets for parallelizing algorithms in algebraic geometry](https://mathsites.unibe.ch/siamag19/finalprogramme/www.conftool.com/siamag2019/index5761.html?page=browseSessions&print=export&ismobile=false&form_session=119)
 ** [Lars Kastner: Parallel enumeration of triangulations](https://mathsites.unibe.ch/siamag19/finalprogramme/www.conftool.com/siamag2019/index5761.html?page=browseSessions&print=export&ismobile=false&form_session=119)
