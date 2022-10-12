@@ -12,14 +12,14 @@ Our aim is to persue the development of the Singular/GPI-Space Framework along t
 # Github Repository
 ## Notes
 * The current version of the publicly available code can be downloaded from our Github site 
-[https://github.com/singular-gpispace](https://github.com/singular-gpispace).
+<div align="center">[https://github.com/singular-gpispace](https://github.com/singular-gpispace).<div>
 The code is released under the GPL3 license. The [wiki of the project](??) gives detailed and explicit instructions how to install and examples how to use the Singular/GPI-Space framework. 
 * The Singular/GPI-Space framework code base is currently migrating to the supercomputing package manager Spack, which provides an easy one-line installer experience in any environment from a personal computer to a supercomputer setting. Our repository with Spack packages [https://github.com/singular-gpispace/spack-packages](https://github.com/singular-gpispace/spack-packages) currently provides some of our applications, e.g., pfd-parallel, and all dependencies including Singular, GPI-Space, GPI-2 and Flint. 
 * In case of problems, please open an issue on Github, or feel free to contact us directly via email. 
 ## Releases
 * Release 0.1.0 of pfd-parallel
-    
-This is the first release if the pfd-parallel framework for massively parallel partial fraction decomposition. The release can be obtained via **git clone --branch v0.1.0 https://github.com/singular-gpispace/pfd-parallel.git**. Please refer to the installation instructions on how to install and use the framework. After obtaining the package mangager Spackand registering our repository (as described in the installation instructions), you can install the package and all its dependencies by just typing **spack install pfd-parallel**. When doing this for the first time, plan in some time, since all dependencies are installed in the Spack environment. 
+  
+  This is the first release if the pfd-parallel framework for massively parallel partial fraction decomposition. The release can be obtained via **git clone --branch v0.1.0 https://github.com/singular-gpispace/pfd-parallel.git**. Please refer to the installation instructions on how to install and use the framework. After obtaining the package mangager Spackand registering our repository (as described in the installation instructions), you can install the package and all its dependencies by just typing **spack install pfd-parallel**. When doing this for the first time, plan in some time, since all dependencies are installed in the Spack environment. 
  
 * Release 0.2.0
 
