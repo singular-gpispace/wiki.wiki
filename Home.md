@@ -1,4 +1,4 @@
-# The Computeralgebra/GPI-Space Framework
+# The Singular/GPI-Space Framework
 
 * [GPI-Space](https://www.itwm.fraunhofer.de/en/departments/hpc/products-and-services/gpi-space-memory-driven-computing.html) is a workflow management system, created and successfully applied to problems in high performance numerical simulation by the [Competence Center High Performance Computing](https://www.itwm.fraunhofer.de/de/abteilungen/hpc.html) of [Fraunhofer ITWM](https://www.itwm.fraunhofer.de/). We combine [Singular](https://www.singular.uni-kl.de/) with GPI-Space to create a way of performing massively parallel computations in computer algebra. 
 * Our approach is based on the idea of separating computation and coordination. While Singular is used as the computational backend, the coordination is done by GPI-Space.
