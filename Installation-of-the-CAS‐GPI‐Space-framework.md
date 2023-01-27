@@ -66,17 +66,17 @@ Note that Spack can be uninstalled by just deleting its directory and its config
 
 ```
 
-## Install the Singular/GPI-Space framework
+## Install the CAS-GPI-Space framework
 
 Once you have installed Spack, our package can be installed with just three lines of code.
 
-Clone the Singular/GPI-Space package repository into this directory:
+Clone the CAS-GPI-Space package repository into this directory:
 ```bash
 git clone https://github.com/singular-gpispace/spack-packages.git $software_ROOT/spack-packages
 
 ```
 
-Add the Singular/GPI-Space package repository to the Spack installation:
+Add the CAS-GPI-Space package repository to the Spack installation:
 ```bash
 spack repo add $software_ROOT/spack-packages
 
